@@ -1,0 +1,20 @@
+{
+  "@odata.context": "https://ai-search-mk.search.windows.net/$metadata#datasources/$entity",
+  "@odata.etag": "\"0x8DDCF30FAB3404F\"",
+  "name": "rag-1753856227151-datasource",
+  "description": null,
+  "type": "azureblob",
+  "subtype": null,
+  "indexerPermissionOptions": [],
+  "credentials": {
+    "connectionString": "DefaultEndpointsProtocol=https;AccountName=storageaccountmk20250723;AccountKey=..."
+  },
+  "container": {
+    "name": "my-container",
+    "query": null
+  },
+  "dataChangeDetectionPolicy": null,
+  "dataDeletionDetectionPolicy": null,
+  "encryptionKey": null,
+  "identity": null
+}
